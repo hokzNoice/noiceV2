@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "nccosmetics",
+  "version": "1.0.0+1.21.11",
+  "name": "NC Cosmetics",
+  "description": "Client-side visuals: NC capes, particle wings, halo, crown, jump circles, hit effects, galaxy glint and HUD.",
+  "authors": ["NC"],
+  "license": "MIT",
+  "icon": "assets/nccosmetics/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nc.cosmetics.NcClient"] },
+  "mixins": ["nccosmetics.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
